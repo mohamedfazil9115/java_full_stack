@@ -1,0 +1,2 @@
+methods are the functions that are used continusly
+in code when it is called 
