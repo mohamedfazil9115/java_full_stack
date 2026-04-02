@@ -36,25 +36,36 @@
 // }
 
 
-import java.util.*;
+// import java.util.*;
+// public class day5 {
+
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         int size=sc.nextInt();
+//         int arr[] = new int[size];
+//         for(int i=0;i<arr.length;i++){
+//             if (i==5){
+//                 break;
+//             }
+//             else{
+//                 arr[i]=sc.nextInt();
+//             }
+//         }
+//         System.out.println("arrvalues");
+//         for (int j=0;j<arr.length;j++){
+//             System.out.print("\t");
+//             System.out.print(arr[j]);
+//         }
+//     }
+// }
+class hello{
+
+}
+
 public class day5 {
 
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int size=sc.nextInt();
-        int arr[] = new int[size];
-        for(int i=0;i<arr.length;i++){
-            if (i==5){
-                break;
-            }
-            else{
-                arr[i]=sc.nextInt();
-            }
-        }
-        System.out.println("arrvalues");
-        for (int j=0;j<arr.length;j++){
-            System.out.print("\t");
-            System.out.print(arr[j]);
-        }
+        hello obj;
+        System.out.println();
     }
 }
